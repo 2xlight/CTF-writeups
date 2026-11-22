@@ -1,5 +1,3 @@
-### Spootify
->
 ```
 document.cookie
 Object.entries(localStorage)
